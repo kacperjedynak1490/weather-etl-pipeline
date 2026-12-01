@@ -18,6 +18,8 @@ Srednia wartosci temperatury dla Kraków w miesiacu Październik wynosi 10.7°C
 ************************************************************
 Srednia wartosci temperatury dla Kraków w miesiacu Listopad wynosi 3.4°C
 ************************************************************
+Srednia wartosci temperatury dla Kraków w miesiacu Grudzień wynosi -8.9°C
+************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Marzec wynosi 6.0°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Kwiecień wynosi 10.4°C
@@ -35,6 +37,8 @@ Srednia wartosci temperatury dla Poznań w miesiacu Wrzesień wynosi 16.3°C
 Srednia wartosci temperatury dla Poznań w miesiacu Październik wynosi 11.3°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Listopad wynosi 3.2°C
+************************************************************
+Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi -2.9°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Marzec wynosi 7.6°C
 ************************************************************
@@ -54,6 +58,8 @@ Srednia wartosci temperatury dla Radom w miesiacu Październik wynosi 10.6°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Listopad wynosi 3.0°C
 ************************************************************
+Srednia wartosci temperatury dla Radom w miesiacu Grudzień wynosi -5.0°C
+************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Marzec wynosi 6.7°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Kwiecień wynosi 9.9°C
@@ -72,6 +78,8 @@ Srednia wartosci temperatury dla Warszawa w miesiacu Październik wynosi 10.6°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Listopad wynosi 2.9°C
 ************************************************************
+Srednia wartosci temperatury dla Warszawa w miesiacu Grudzień wynosi -5.3°C
+************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Marzec wynosi 4.2°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Kwiecień wynosi 10.2°C
@@ -89,4 +97,6 @@ Srednia wartosci temperatury dla Wrocław w miesiacu Wrzesień wynosi 16.5°C
 Srednia wartosci temperatury dla Wrocław w miesiacu Październik wynosi 11.2°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Listopad wynosi 3.6°C
+************************************************************
+Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi -4.2°C
 ************************************************************
