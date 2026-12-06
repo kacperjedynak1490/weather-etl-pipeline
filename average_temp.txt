@@ -38,7 +38,7 @@ Srednia wartosci temperatury dla Poznań w miesiacu Październik wynosi 11.3°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Listopad wynosi 3.2°C
 ************************************************************
-Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi -0.6°C
+Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi -0.7°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Marzec wynosi 7.6°C
 ************************************************************
@@ -58,7 +58,7 @@ Srednia wartosci temperatury dla Radom w miesiacu Październik wynosi 10.6°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Listopad wynosi 3.0°C
 ************************************************************
-Srednia wartosci temperatury dla Radom w miesiacu Grudzień wynosi -0.6°C
+Srednia wartosci temperatury dla Radom w miesiacu Grudzień wynosi -0.7°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Marzec wynosi 6.7°C
 ************************************************************
@@ -78,7 +78,7 @@ Srednia wartosci temperatury dla Warszawa w miesiacu Październik wynosi 10.6°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Listopad wynosi 2.9°C
 ************************************************************
-Srednia wartosci temperatury dla Warszawa w miesiacu Grudzień wynosi -0.6°C
+Srednia wartosci temperatury dla Warszawa w miesiacu Grudzień wynosi -0.7°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Marzec wynosi 4.2°C
 ************************************************************
@@ -98,5 +98,5 @@ Srednia wartosci temperatury dla Wrocław w miesiacu Październik wynosi 11.2°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Listopad wynosi 3.6°C
 ************************************************************
-Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi -1.2°C
+Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi -1.3°C
 ************************************************************
