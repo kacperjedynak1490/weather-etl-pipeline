@@ -38,7 +38,7 @@ Srednia wartosci temperatury dla Poznań w miesiacu Październik wynosi 11.3°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Listopad wynosi 3.2°C
 ************************************************************
-Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi 0.6°C
+Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi 0.7°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Marzec wynosi 7.6°C
 ************************************************************
@@ -98,5 +98,5 @@ Srednia wartosci temperatury dla Wrocław w miesiacu Październik wynosi 11.2°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Listopad wynosi 3.6°C
 ************************************************************
-Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi 0.4°C
+Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi 0.5°C
 ************************************************************
