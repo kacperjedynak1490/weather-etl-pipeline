@@ -38,7 +38,7 @@ Srednia wartosci temperatury dla Poznań w miesiacu Październik wynosi 11.3°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Listopad wynosi 3.2°C
 ************************************************************
-Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi 2.0°C
+Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi 2.1°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Marzec wynosi 7.6°C
 ************************************************************
