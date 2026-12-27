@@ -98,5 +98,5 @@ Srednia wartosci temperatury dla Wrocław w miesiacu Październik wynosi 11.2°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Listopad wynosi 3.6°C
 ************************************************************
-Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi 2.8°C
+Srednia wartosci temperatury dla Wrocław w miesiacu Grudzień wynosi 2.7°C
 ************************************************************
