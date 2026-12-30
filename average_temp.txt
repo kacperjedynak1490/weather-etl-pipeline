@@ -58,7 +58,7 @@ Srednia wartosci temperatury dla Radom w miesiacu Październik wynosi 10.6°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Listopad wynosi 3.0°C
 ************************************************************
-Srednia wartosci temperatury dla Radom w miesiacu Grudzień wynosi 2.7°C
+Srednia wartosci temperatury dla Radom w miesiacu Grudzień wynosi 2.8°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Marzec wynosi 6.7°C
 ************************************************************
