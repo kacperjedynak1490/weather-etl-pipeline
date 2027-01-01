@@ -1,6 +1,6 @@
 Analiza średniej temperatury powietrza w danym mieście:
 
-Srednia wartosci temperatury dla Kraków w miesiacu Styczeń wynosi 4.9°C
+Srednia wartosci temperatury dla Kraków w miesiacu Styczeń wynosi 4.3°C
 ************************************************************
 Srednia wartosci temperatury dla Kraków w miesiacu Marzec wynosi 7.5°C
 ************************************************************
@@ -22,7 +22,7 @@ Srednia wartosci temperatury dla Kraków w miesiacu Listopad wynosi 3.4°C
 ************************************************************
 Srednia wartosci temperatury dla Kraków w miesiacu Grudzień wynosi 3.5°C
 ************************************************************
-Srednia wartosci temperatury dla Poznań w miesiacu Styczeń wynosi 4.3°C
+Srednia wartosci temperatury dla Poznań w miesiacu Styczeń wynosi 4.0°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Marzec wynosi 6.0°C
 ************************************************************
@@ -44,7 +44,7 @@ Srednia wartosci temperatury dla Poznań w miesiacu Listopad wynosi 3.2°C
 ************************************************************
 Srednia wartosci temperatury dla Poznań w miesiacu Grudzień wynosi 3.2°C
 ************************************************************
-Srednia wartosci temperatury dla Radom w miesiacu Styczeń wynosi 4.7°C
+Srednia wartosci temperatury dla Radom w miesiacu Styczeń wynosi 3.4°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Marzec wynosi 7.6°C
 ************************************************************
@@ -66,7 +66,7 @@ Srednia wartosci temperatury dla Radom w miesiacu Listopad wynosi 3.0°C
 ************************************************************
 Srednia wartosci temperatury dla Radom w miesiacu Grudzień wynosi 3.0°C
 ************************************************************
-Srednia wartosci temperatury dla Warszawa w miesiacu Styczeń wynosi 4.2°C
+Srednia wartosci temperatury dla Warszawa w miesiacu Styczeń wynosi 3.2°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Marzec wynosi 6.7°C
 ************************************************************
@@ -88,7 +88,7 @@ Srednia wartosci temperatury dla Warszawa w miesiacu Listopad wynosi 2.9°C
 ************************************************************
 Srednia wartosci temperatury dla Warszawa w miesiacu Grudzień wynosi 3.0°C
 ************************************************************
-Srednia wartosci temperatury dla Wrocław w miesiacu Styczeń wynosi 5.2°C
+Srednia wartosci temperatury dla Wrocław w miesiacu Styczeń wynosi 5.4°C
 ************************************************************
 Srednia wartosci temperatury dla Wrocław w miesiacu Marzec wynosi 4.2°C
 ************************************************************
